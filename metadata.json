@@ -1,0 +1,6 @@
+{
+  "name": "QUANG TOOLBOX",
+  "description": "All-in-One Online Tools platform with 51 fast, free, browser-based utilities across 14 categories including security, programming, text, finance, KDP, puzzles, PDF, barcode, color, and unit converters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
